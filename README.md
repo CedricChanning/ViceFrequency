@@ -4,7 +4,7 @@
 
 > iPad 版已开放测试。[通过 TestFlight 加入测试 ↗](https://testflight.apple.com/join/3f5DC64k)
 
-![iPadOS 26+](assets/readme/ipados.svg) ![SwiftUI](assets/readme/swiftui.svg) ![Audio Fingerprinting](assets/readme/audio.svg) ![On-Device](assets/readme/on-device.svg)　**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md)
 
 [获取应用](#获取应用) · [功能展示](#功能展示) · [快速开始](#快速开始) · [工作原理](#工作原理) · [常见问题](#识别效果与常见问题) · [反馈与联系](#反馈与联系)
 

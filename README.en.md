@@ -4,7 +4,7 @@
 
 > The iPad beta is open. [Join on TestFlight ↗](https://testflight.apple.com/join/3f5DC64k)
 
-![iPadOS 26+](assets/readme/ipados.svg) ![SwiftUI](assets/readme/swiftui.svg) ![Audio Fingerprinting](assets/readme/audio.svg) ![On-Device](assets/readme/on-device.svg)　[简体中文](README.md) · **English**
+[简体中文](README.md) · **English**
 
 [Get the App](#get-the-app) · [Features](#features) · [Quick Start](#quick-start) · [How It Works](#how-it-works) · [FAQ](#recognition-tips--faq) · [Feedback & Contact](#feedback--contact)
 
