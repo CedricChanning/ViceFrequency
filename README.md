@@ -1,6 +1,6 @@
 ![ViceFrequency](assets/readme/ViceFrequency-Coast.png)
 
-<h2 align="center">让 iPad 成为 GTA VI 的双语字幕副屏</h2>
+<h1 align="center">让 iPad 成为 GTA VI 的双语字幕副屏</h1>
 
 > iPad 版已开放测试。[通过 TestFlight 加入测试 ↗](https://testflight.apple.com/join/3f5DC64k)
 
