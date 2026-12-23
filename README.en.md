@@ -12,7 +12,7 @@
 
 Some stories in GTA VI are meant to be heard.
 
-The banter between radio hosts, fragments of song lyrics, and ever-changing police dispatches are all part of this world.
+The banter between radio hosts, stories told on podcasts, fragments of song lyrics, and ever-changing police dispatches are all part of this world.
 
 ViceFrequency is a native bilingual subtitle companion for GTA VI, built with SwiftUI. Simply place your iPad nearby, and ViceFrequency will recognize game audio through its microphone and display synchronized English and Simplified Chinese subtitles.
 
@@ -20,13 +20,13 @@ No direct connection to your console or capture card is required. Once the neces
 
 Currently available exclusively on iPadOS, with support for macOS and iOS planned for the future.
 
-> **Planned feature · NPC dialogue**<br> We plan to add synchronized bilingual subtitles for NPC dialogue in GTA VI. The current version supports radio shows, songs, and police dispatches.
+> **Planned feature · NPC dialogue**<br> We plan to add synchronized bilingual subtitles for NPC dialogue in GTA VI. The current version supports every in-game radio station and podcast channel, as well as songs and police dispatches.
 
 > **Subtitle updates and more languages**<br> ViceFrequency currently displays the original English text alongside Simplified Chinese translations from [liusihang / GTAVI-LocalizationPlus-Translations](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations). By default, ViceFrequency checks for compatible subtitle updates from the project and asks before downloading them. You can also check manually or enable automatic updates over Wi-Fi. We’ll add support for new languages as soon as we can after the project releases them.
 
 ## Features
 
-- **Radio shows** — Follow broadcasts across all in-game stations, each with its own logo and color palette.
+- **Radio and podcasts** — Follow every radio station and every podcast channel in the game, each with its own logo and color palette.
 - **Songs and lyrics** — See the song title and artist, then follow English lyrics alongside their Simplified Chinese translation.
 - **Police dispatches** — Read incident reports, suspect descriptions, and pursuit updates as they come in.
 - **Reading modes** — Choose Immersive or Focus mode and a split or centered layout to suit where you sit.
