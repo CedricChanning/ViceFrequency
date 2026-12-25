@@ -1,8 +1,8 @@
 ![ViceFrequency](assets/readme/ViceFrequency-Coast.png)
 
-<h2 align="center">Turn your iPad into a bilingual subtitle display for GTA VI</h2>
+<h2 align="center">Turn your iPhone or iPad into a subtitle display for GTA VI</h2>
 
-> The iPad beta is open. [Join on TestFlight ↗](https://testflight.apple.com/join/3f5DC64k)
+> The beta for iPhone and iPad is open. [Join on TestFlight ↗](https://testflight.apple.com/join/3f5DC64k)
 
 [简体中文](README.md) · **English**
 
@@ -14,22 +14,23 @@ Some stories in GTA VI are meant to be heard.
 
 The banter between radio hosts, stories told on podcasts, fragments of song lyrics, and ever-changing police dispatches are all part of this world.
 
-ViceFrequency is a native bilingual subtitle companion for GTA VI, built with SwiftUI. Simply place your iPad nearby, and ViceFrequency will recognize game audio through its microphone and display synchronized English and Simplified Chinese subtitles.
+ViceFrequency is a native subtitle companion for GTA VI built with SwiftUI. Place your iPhone or iPad nearby, and the app uses its microphone to recognize game audio from your speakers and display subtitles in sync.
+
+On iPhone, read Simplified Chinese subtitles in portrait to see the surrounding lines, or turn your phone sideways to focus on the current line. On iPad, read the original English alongside the Simplified Chinese translation.
 
 No direct connection to your console or capture card is required. Once the necessary resources are installed, recognition works entirely offline.
 
-Currently available exclusively on iPadOS, with support for macOS and iOS planned for the future.
-
 > **Planned feature · NPC dialogue**<br> We plan to add synchronized bilingual subtitles for NPC dialogue in GTA VI. The current version supports every in-game radio station and podcast channel, as well as songs and police dispatches.
 
-> **Subtitle updates and more languages**<br> ViceFrequency currently displays the original English text alongside Simplified Chinese translations from [liusihang / GTAVI-LocalizationPlus-Translations](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations). By default, ViceFrequency checks for compatible subtitle updates from the project and asks before downloading them. You can also check manually or enable automatic updates over Wi-Fi. We’ll add support for new languages as soon as we can after the project releases them.
+> **Subtitle updates and more languages**<br> On iPhone, subtitles are in Simplified Chinese. On iPad, you can read the original English alongside the Simplified Chinese translation. Translations come from [liusihang / GTAVI-LocalizationPlus-Translations](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations). Starting with 0.4.0, ViceFrequency automatically installs compatible subtitle updates over Wi-Fi by default. You can also check manually or have the app ask before downloading updates. Upgrading preserves your saved preference. We’ll add support for new languages as soon as we can after the project releases them.
 
 ## Features
 
 - **Radio and podcasts** — Follow every radio station and every podcast channel in the game, each with its own logo and color palette.
-- **Songs and lyrics** — See the song title and artist, then follow English lyrics alongside their Simplified Chinese translation.
+- **Songs and lyrics** — See the song title and artist and follow the lyrics in sync with the music.
 - **Police dispatches** — Read incident reports, suspect descriptions, and pursuit updates as they come in.
-- **Reading modes** — Choose Immersive or Focus mode and a split or centered layout to suit where you sit.
+- **Reading on iPhone** — See surrounding lines in portrait or focus on the current line in landscape. Listening continues as you rotate your phone.
+- **Reading on iPad** — Read English and Simplified Chinese together. Choose Immersive or Focus mode and a split or centered layout.
 - **Appearance** — Switch between light and dark mode or follow your device’s appearance.
 - **Offline recognition** — Download the packs you need once and recognize supported audio without an internet connection.
 
@@ -50,21 +51,21 @@ Currently available exclusively on iPadOS, with support for macOS and iOS planne
 
 ## Get the App
 
+- **iOS** · Requires iOS 26.0 or later · [TestFlight](https://testflight.apple.com/join/3f5DC64k) · Optimizations for iPhone Duo are planned.
 - **iPadOS** · Requires iPadOS 26.0 or later · [TestFlight](https://testflight.apple.com/join/3f5DC64k)
 - **macOS** · We plan to start with TestFlight and later offer a standalone installer through GitHub Releases as well.
-- **iOS** · Planned, with optimizations specifically for iPhone Duo
 
 ## Quick Start
 
-1. **Set up your iPad.** Place it where the microphone can clearly pick up GTA VI from your TV or speakers. Allow microphone access when prompted.
+1. **Set up your iPhone or iPad.** Place it where the microphone can clearly pick up GTA VI from your TV or speakers. Allow microphone access when prompted.
 2. **Install recognition resources.** Choose and download the packs you need. For details and updates, see [liusihang](https://github.com/liusihang)’s [audio fingerprint libraries](https://github.com/liusihang/Veyra-LocalizationPlus) and [subtitle project](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations).
-3. **Start listening.** Launch GTA VI, then tap the microphone icon in the lower-right corner of the ViceFrequency screen when the app is idle. Subtitles appear automatically when the app recognizes audio covered by your installed packs.
+3. **Start listening.** Launch GTA VI, then tap the microphone icon in ViceFrequency when the app is idle. Subtitles appear automatically when the app recognizes audio covered by your installed packs.
 
 ## How It Works
 
 ViceFrequency works much like a music recognition app.
 
-It listens to game audio through your device’s microphone, extracts audio fingerprints, and matches them against locally installed resources to identify the content and its playback position. It then displays the corresponding bilingual subtitles in sync with the audio.
+It listens to game audio through your device’s microphone, extracts audio fingerprints, and matches them against locally installed resources to identify the content and its playback position. It then displays the corresponding subtitles in sync with the audio.
 
 Recognition takes place entirely on your device, with no internet connection required. Microphone audio is never saved as a recording or uploaded to a server.
 
@@ -72,10 +73,10 @@ ViceFrequency currently recognizes only game audio covered by the installed reso
 
 ## Recognition Tips & FAQ
 
-If subtitles appear intermittently, move your iPad closer to the speakers and reduce background noise. Overlapping sounds in the game can also make some clips harder to recognize.
+If subtitles appear intermittently, move your device closer to the speakers and reduce background noise. Overlapping sounds in the game can also make some clips harder to recognize.
 
-- **Do I need to connect my iPad to my console?**<br>No. Your iPad uses its built-in microphone to hear your speakers. No cable or capture card is needed.
-- **Can I play with headphones?**<br>Only if the game audio also plays through speakers that your iPad can hear.
+- **Do I need to connect my device to my console?**<br>No. Your device uses its built-in microphone to hear your speakers. No cable or capture card is needed.
+- **Can I play with headphones?**<br>Only if the game audio also plays through speakers that your device can hear.
 - **Why are some subtitles missing?**<br>Check that you’ve installed the right resource pack. Clips missing from the pack won’t display subtitles.
 - **Does it cover all NPC dialogue?**<br>NPC dialogue is planned but not supported yet. Coverage will depend on the recognition resources and subtitles available at launch.
 - **Do I need to stay online?**<br>No. Downloads and update checks require a connection. Recognition works offline once the packs are installed.
