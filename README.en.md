@@ -20,8 +20,6 @@ On iPhone, read Simplified Chinese subtitles in portrait to see the surrounding 
 
 No direct connection to your console or capture card is required. Once the necessary resources are installed, recognition works entirely offline.
 
-> **Planned feature · NPC dialogue**<br> We plan to add synchronized bilingual subtitles for NPC dialogue in GTA VI. The current version supports every in-game radio station and podcast channel, as well as songs and police dispatches.
-
 > **Subtitle updates and more languages**<br> On iPhone, subtitles are in Simplified Chinese. On iPad, you can read the original English alongside the Simplified Chinese translation. Translations come from [liusihang / GTAVI-LocalizationPlus-Translations](https://github.com/liusihang/GTAVI-LocalizationPlus-Translations). Starting with 0.4.0, ViceFrequency automatically installs compatible subtitle updates over Wi-Fi by default. You can also check manually or have the app ask before downloading updates. Upgrading preserves your saved preference. We’ll add support for new languages as soon as we can after the project releases them.
 
 ## Features
@@ -29,6 +27,7 @@ No direct connection to your console or capture card is required. Once the neces
 - **Radio and podcasts** — Follow every radio station and every podcast channel in the game, each with its own logo and color palette.
 - **Songs and lyrics** — See the song title and artist and follow the lyrics in sync with the music.
 - **Police dispatches** — Read incident reports, suspect descriptions, and pursuit updates as they come in.
+- **NPC dialogue** — Follow conversations with synced subtitles. Different colors show who’s speaking.
 - **Reading on iPhone** — See surrounding lines in portrait or focus on the current line in landscape. Listening continues as you rotate your phone.
 - **Reading on iPad** — Read English and Simplified Chinese together. Choose Immersive or Focus mode and a split or centered layout.
 - **Appearance** — Switch between light and dark mode or follow your device’s appearance.
@@ -78,7 +77,7 @@ If subtitles appear intermittently, move your device closer to the speakers and 
 - **Do I need to connect my device to my console?**<br>No. Your device uses its built-in microphone to hear your speakers. No cable or capture card is needed.
 - **Can I play with headphones?**<br>Only if the game audio also plays through speakers that your device can hear.
 - **Why are some subtitles missing?**<br>Check that you’ve installed the right resource pack. Clips missing from the pack won’t display subtitles.
-- **Does it cover all NPC dialogue?**<br>NPC dialogue is planned but not supported yet. Coverage will depend on the recognition resources and subtitles available at launch.
+- **Does it cover all NPC dialogue?**<br>No. Once you install the NPC dialogue pack, subtitles appear when the app recognizes a conversation included in the pack.
 - **Do I need to stay online?**<br>No. Downloads and update checks require a connection. Recognition works offline once the packs are installed.
 - **Is my microphone audio recorded or uploaded?**<br>No. Microphone audio stays on your device and is never saved as a recording. See our [privacy policy](https://github.com/CedricChanning/ViceFrequency/blob/main/PRIVACY.md#english).
 - **Is ViceFrequency free?**<br>Yes. There are no ads or in-app purchases, and you don’t need an account to use the app.
