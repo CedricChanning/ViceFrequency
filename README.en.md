@@ -1,11 +1,11 @@
 ![ViceFrequency](assets/readme/ViceFrequency-Coast.png)
 
-<h2 align="center">
+<h1 align="center">
 Turn your iPhone or iPad into a subtitle display for GTA VI<br>
 让 iPhone 和 iPad 成为 GTA VI 的中文字幕副屏<br>
 讓 iPhone 和 iPad 成為 GTA VI 的繁中字幕副螢幕<br>
 iPhone과 iPad를 GTA VI 한국어 자막 전용 화면으로
-</h2>
+</h1>
 
 **English** · [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [한국어](README.ko.md)
 
