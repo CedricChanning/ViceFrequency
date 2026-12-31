@@ -1,4 +1,8 @@
-![ViceFrequency](assets/readme/ViceFrequency-Coast.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ViceFrequency-Coast.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ViceFrequency-Coast.png">
+  <img src="assets/readme/light/ViceFrequency-Coast.png" alt="ViceFrequency">
+</picture>
 
 <h1 align="center">
 讓 iPhone 和 iPad 成為 GTA VI 的繁中字幕副螢幕<br>
@@ -52,23 +56,59 @@ ViceFrequency 是一款專為 GTA VI 設計的原生 App，讓你把 iPhone 或 
 - **外觀**　支援淺色和深色外觀，也能跟著系統自動切換
 - **離線辨識**　安裝所需的資源後，即可在裝置上離線辨識遊戲聲音
 
-[![iPhone 和 iPad 同步顯示 Flash FM 字幕](assets/readme/zh-Hant/01.webp)](assets/readme/zh-Hant/01.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/01.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/01.webp">
+  <img src="assets/readme/light/zh-Hant/01.webp" alt="iPhone 和 iPad 同步顯示 Flash FM 字幕">
+</picture>
 
-[![電台台標與主題色](assets/readme/zh-Hant/02.webp)](assets/readme/zh-Hant/02.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/02.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/02.webp">
+  <img src="assets/readme/light/zh-Hant/02.webp" alt="電台台標與主題色">
+</picture>
 
-[![電台節目、歌曲資訊與歌詞](assets/readme/zh-Hant/03.webp)](assets/readme/zh-Hant/03.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/03.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/03.webp">
+  <img src="assets/readme/light/zh-Hant/03.webp" alt="電台節目、歌曲資訊與歌詞">
+</picture>
 
-[![警用通訊與追捕進度](assets/readme/zh-Hant/04.webp)](assets/readme/zh-Hant/04.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/04.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/04.webp">
+  <img src="assets/readme/light/zh-Hant/04.webp" alt="警用通訊與追捕進度">
+</picture>
 
-[![在 iPad 和 iPhone 上閱讀 Podcast 字幕](assets/readme/zh-Hant/05.webp)](assets/readme/zh-Hant/05.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/05.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/05.webp">
+  <img src="assets/readme/light/zh-Hant/05.webp" alt="在 iPad 和 iPhone 上閱讀 Podcast 字幕">
+</picture>
 
-[![以不同顏色區分 NPC 對話中的說話者](assets/readme/zh-Hant/06.webp)](assets/readme/zh-Hant/06.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/06.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/06.webp">
+  <img src="assets/readme/light/zh-Hant/06.webp" alt="以不同顏色區分 NPC 對話中的說話者">
+</picture>
 
-[![iPad 的沉浸模式、專注模式與版面配置](assets/readme/zh-Hant/07.webp)](assets/readme/zh-Hant/07.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/07.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/07.webp">
+  <img src="assets/readme/light/zh-Hant/07.webp" alt="iPad 的沉浸模式、專注模式與版面配置">
+</picture>
 
-[![iPhone 直向與橫向閱讀](assets/readme/zh-Hant/08.webp)](assets/readme/zh-Hant/08.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/08.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/08.webp">
+  <img src="assets/readme/light/zh-Hant/08.webp" alt="iPhone 直向與橫向閱讀">
+</picture>
 
-[![淺色與深色外觀](assets/readme/zh-Hant/09.webp)](assets/readme/zh-Hant/09.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/09.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/zh-Hant/09.webp">
+  <img src="assets/readme/light/zh-Hant/09.webp" alt="淺色與深色外觀">
+</picture>
 
 ## 取得 App
 

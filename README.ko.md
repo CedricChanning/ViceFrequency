@@ -1,4 +1,8 @@
-![ViceFrequency](assets/readme/ViceFrequency-Coast.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ViceFrequency-Coast.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ViceFrequency-Coast.png">
+  <img src="assets/readme/light/ViceFrequency-Coast.png" alt="ViceFrequency">
+</picture>
 
 <h1 align="center">
 iPhone과 iPad를 GTA VI 한국어 자막 전용 화면으로<br>
@@ -54,23 +58,59 @@ iPhone을 세로로 들면 앞뒤 내용까지 함께 읽을 수 있고, 가로�
 - **화면 모드**　라이트 모드와 다크 모드를 지원하며 시스템 설정에 따라 자동으로 전환할 수 있습니다.
 - **오프라인 인식**　필요한 리소스를 설치하면 인터넷 연결 없이 기기에서 게임 소리를 인식합니다.
 
-[![iPhone과 iPad에 표시된 Flash FM 자막](assets/readme/ko/01.webp)](assets/readme/ko/01.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/01.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/01.webp">
+  <img src="assets/readme/light/ko/01.webp" alt="iPhone과 iPad에 표시된 Flash FM 자막">
+</picture>
 
-[![라디오 방송국별 로고와 테마 색상](assets/readme/ko/02.webp)](assets/readme/ko/02.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/02.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/02.webp">
+  <img src="assets/readme/light/ko/02.webp" alt="라디오 방송국별 로고와 테마 색상">
+</picture>
 
-[![라디오 방송과 곡 정보, 원문 가사](assets/readme/ko/03.webp)](assets/readme/ko/03.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/03.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/03.webp">
+  <img src="assets/readme/light/ko/03.webp" alt="라디오 방송과 곡 정보, 원문 가사">
+</picture>
 
-[![경찰 무전으로 전해지는 추격 상황](assets/readme/ko/04.webp)](assets/readme/ko/04.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/04.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/04.webp">
+  <img src="assets/readme/light/ko/04.webp" alt="경찰 무전으로 전해지는 추격 상황">
+</picture>
 
-[![iPad와 iPhone에서 보는 팟캐스트 자막](assets/readme/ko/05.webp)](assets/readme/ko/05.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/05.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/05.webp">
+  <img src="assets/readme/light/ko/05.webp" alt="iPad와 iPhone에서 보는 팟캐스트 자막">
+</picture>
 
-[![화자에 따라 색상이 다른 NPC 대화 자막](assets/readme/ko/06.webp)](assets/readme/ko/06.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/06.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/06.webp">
+  <img src="assets/readme/light/ko/06.webp" alt="화자에 따라 색상이 다른 NPC 대화 자막">
+</picture>
 
-[![iPad의 몰입 모드와 집중 모드, 화면 배치](assets/readme/ko/07.webp)](assets/readme/ko/07.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/07.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/07.webp">
+  <img src="assets/readme/light/ko/07.webp" alt="iPad의 몰입 모드와 집중 모드, 화면 배치">
+</picture>
 
-[![iPhone 세로 화면과 가로 화면의 자막](assets/readme/ko/08.webp)](assets/readme/ko/08.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/08.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/08.webp">
+  <img src="assets/readme/light/ko/08.webp" alt="iPhone 세로 화면과 가로 화면의 자막">
+</picture>
 
-[![라이트 모드와 다크 모드](assets/readme/ko/09.webp)](assets/readme/ko/09.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ko/09.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ko/09.webp">
+  <img src="assets/readme/light/ko/09.webp" alt="라이트 모드와 다크 모드">
+</picture>
 
 ## 앱 설치
 

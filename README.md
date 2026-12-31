@@ -1,4 +1,8 @@
-![ViceFrequency](assets/readme/ViceFrequency-Coast.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ViceFrequency-Coast.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ViceFrequency-Coast.png">
+  <img src="assets/readme/light/ViceFrequency-Coast.png" alt="ViceFrequency">
+</picture>
 
 <h1 align="center">
 让 iPhone 和 iPad 成为 GTA VI 的中文字幕副屏<br>
@@ -52,23 +56,59 @@ ViceFrequency 是一款为 GTA VI 打造的原生字幕副屏应用。把 iPhone
 - **外观适配**　支持浅色与深色外观，可跟随系统自动切换
 - **离线识别**　安装所需资源后，无需联网即可在设备端完成音频识别
 
-[![产品主视觉](assets/readme/01.webp)](assets/readme/01.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/01.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/01.webp">
+  <img src="assets/readme/light/01.webp" alt="产品主视觉">
+</picture>
 
-[![电台节目](assets/readme/02.webp)](assets/readme/02.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/02.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/02.webp">
+  <img src="assets/readme/light/02.webp" alt="电台节目">
+</picture>
 
-[![电台节目与歌曲](assets/readme/03.webp)](assets/readme/03.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/03.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/03.webp">
+  <img src="assets/readme/light/03.webp" alt="电台节目与歌曲">
+</picture>
 
-[![警用通讯](assets/readme/04.webp)](assets/readme/04.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/04.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/04.webp">
+  <img src="assets/readme/light/04.webp" alt="警用通讯">
+</picture>
 
-[![播客](assets/readme/05.webp)](assets/readme/05.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/05.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/05.webp">
+  <img src="assets/readme/light/05.webp" alt="播客">
+</picture>
 
-[![NPC 对话](assets/readme/06.webp)](assets/readme/06.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/06.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/06.webp">
+  <img src="assets/readme/light/06.webp" alt="NPC 对话">
+</picture>
 
-[![iPad 阅读模式与布局](assets/readme/07.webp)](assets/readme/07.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/07.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/07.webp">
+  <img src="assets/readme/light/07.webp" alt="iPad 阅读模式与布局">
+</picture>
 
-[![iPhone 横竖屏阅读](assets/readme/08.webp)](assets/readme/08.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/08.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/08.webp">
+  <img src="assets/readme/light/08.webp" alt="iPhone 横竖屏阅读">
+</picture>
 
-[![深浅色外观](assets/readme/09.webp)](assets/readme/09.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/09.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/09.webp">
+  <img src="assets/readme/light/09.webp" alt="深浅色外观">
+</picture>
 
 ## 获取应用
 

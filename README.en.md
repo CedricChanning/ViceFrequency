@@ -1,4 +1,8 @@
-![ViceFrequency](assets/readme/ViceFrequency-Coast.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ViceFrequency-Coast.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/light/ViceFrequency-Coast.png">
+  <img src="assets/readme/light/ViceFrequency-Coast.png" alt="ViceFrequency">
+</picture>
 
 <h1 align="center">
 Turn your iPhone or iPad into a subtitle display for GTA VI<br>
